@@ -29,6 +29,7 @@ relación refleja nuestros miedos, nuestros anhelos y nuestra propia
 búsqueda del Creador.
 
 - 🇪🇸 Español: [El_Creador_y_la_Criatura](https://github.com/System-Ready/El_Creador_y_la_Criatura)
+- 🇬🇧 English: [The_Creator_and_the_Creature](https://github.com/System-Ready/The_Creator_and_the_Creature)
 
 ### 3. Máquinas que aprenden de nosotros
 
@@ -39,3 +40,14 @@ funcionamiento real de los modelos de lenguaje —memoria, contexto,
 alucinaciones, sycophancy, alineamiento e interpretabilidad.
 
 - 🇪🇸 Español: [Máquinas_que_aprenden_de_nosotros](https://github.com/System-Ready/Maquinas_que_aprenden_de_nosotros)
+
+### 4. Lágrimas en la lluvia
+
+La conciencia ante la muerte y la promesa de continuar vista a través
+de la ciencia ficción: fabricar una mente, implantar recuerdos, copiar
+o transferir el yo, sobrevivir a la muerte del cuerpo o disolverse en
+una conciencia colectiva, leído desde la tensión entre dualismo e
+hilemorfismo y frente a las promesas del transhumanismo y el
+posthumanismo.
+
+- 🇪🇸 Español: [Lagrimas_en_la_lluvia](https://github.com/System-Ready/Lagrimas_en_la_lluvia)
