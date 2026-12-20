@@ -12,6 +12,8 @@ en LaTeX con una estética retro-futurista de terminal de los años 80
 
 ## Libros / Books
 
+🌐 Web: [system-ready.github.io](https://system-ready.github.io/) · 📚 [Página del autor en Amazon](https://www.amazon.es/stores/Gin%C3%A9s-Carrascal-de-las-Heras/author/B0HFDD9SYX?ref=ap_rdr&shoppingPortalEnabled=true)
+
 ### 1. De Metrópolis a ChatGPT
 
 Un siglo de inteligencia artificial visto a través de la ciencia
