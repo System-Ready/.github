@@ -35,7 +35,7 @@ búsqueda del Creador.
 
 ### 3. Máquinas que aprenden de nosotros
 
-Lo que los Doctores de la Iglesia revelan sobre los LLMs: un diálogo
+Lo que los Doctores de la Iglesia revelan sobre los grandes modelos de lenguaje: un diálogo
 entre el pensamiento de Agustín, Tomás de Aquino, Anselmo,
 Buenaventura y otros grandes pensadores cristianos, y el
 funcionamiento real de los modelos de lenguaje —memoria, contexto,
